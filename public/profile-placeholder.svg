@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-label="Profile photo placeholder for Nandini Tiwari">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#132d31"/>
+      <stop offset=".52" stop-color="#185257"/>
+      <stop offset="1" stop-color="#d4a062"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".25" cy=".15" r=".8">
+      <stop stop-color="#f2d39a" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#f2d39a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="760" rx="40" fill="url(#bg)"/>
+  <rect width="640" height="760" rx="40" fill="url(#glow)"/>
+  <circle cx="320" cy="288" r="102" fill="#f3eadb" opacity=".2"/>
+  <path d="M148 647c15-127 83-194 172-194s157 67 172 194" fill="#f3eadb" opacity=".2"/>
+  <text x="320" y="696" fill="#f7eedf" font-family="Georgia, serif" font-size="58" text-anchor="middle" letter-spacing="13">NT</text>
+  <text x="320" y="729" fill="#f7eedf" fill-opacity=".7" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" letter-spacing="5">YOUR PHOTO HERE</text>
+</svg>
