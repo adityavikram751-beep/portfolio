@@ -34,7 +34,7 @@ export function ContactForm() {
     setStatus({ kind: "loading" });
 
     try {
-      const whatsappNumber = "918175022207";
+      const whatsappNumber = "919666041350";
 
       // Professional WhatsApp Message
       const whatsappMessage = `
